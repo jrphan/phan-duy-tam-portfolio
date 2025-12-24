@@ -477,13 +477,19 @@ function ProjectsSection() {
     let targetScrollLeft = 0
     let currentScrollLeft = 0
     let animationFrameId: number
+    let isAnimating = false
 
     const smoothScroll = () => {
-      currentScrollLeft += (targetScrollLeft - currentScrollLeft) * 0.1
+      const diff = targetScrollLeft - currentScrollLeft
+      const damping = 0.08 // Lower value = smoother but slower
+
+      currentScrollLeft += diff * damping
       scrollContainer.scrollLeft = currentScrollLeft
 
-      if (Math.abs(targetScrollLeft - currentScrollLeft) > 0.5) {
+      if (Math.abs(diff) > 0.1) {
         animationFrameId = requestAnimationFrame(smoothScroll)
+      } else {
+        isAnimating = false
       }
     }
 
@@ -497,12 +503,16 @@ function ProjectsSection() {
 
         targetScrollLeft = scrollHeight * clampedProgress
 
-        cancelAnimationFrame(animationFrameId)
-        animationFrameId = requestAnimationFrame(smoothScroll)
+        if (!isAnimating) {
+          isAnimating = true
+          animationFrameId = requestAnimationFrame(smoothScroll)
+        }
       }
     }
 
     window.addEventListener("scroll", handleScroll, { passive: true })
+    handleScroll() // Initialize on mount
+
     return () => {
       window.removeEventListener("scroll", handleScroll)
       cancelAnimationFrame(animationFrameId)
@@ -510,28 +520,20 @@ function ProjectsSection() {
   }, [])
 
   return (
-    <section ref={containerRef} className="relative h-[300vh]">
-      <div className="sticky top-0 h-screen overflow-hidden bg-secondary">
+    <div ref={containerRef} className="relative h-[400vh]">
+      <div className="sticky top-0 h-screen overflow-hidden">
         <div
           ref={scrollContainerRef}
-          className="flex h-full w-full snap-x snap-mandatory overflow-x-auto overflow-y-hidden scroll-smooth scrollbar-hide"
-          style={{
-            scrollSnapType: "x mandatory",
-            scrollSnapStop: "always",
-            scrollBehavior: "smooth",
-          }}
+          className="scrollbar-hide flex h-screen snap-x snap-mandatory overflow-x-auto"
+          style={{ scrollSnapType: "x mandatory" }}
         >
-          {projects.map((project, idx) => (
+          {projects.map((project, index) => (
             <motion.div
-              key={idx}
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={isInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.9 }}
-              transition={{ duration: 0.4, delay: idx * 0.1 }}
-              className="flex h-screen w-screen flex-shrink-0 snap-center border-4 border-black bg-white brutalist-shadow"
-              style={{
-                scrollSnapAlign: "center",
-                scrollSnapStop: "always",
-              }}
+              key={index}
+              initial={{ opacity: 0 }}
+              animate={isInView ? { opacity: 1 } : { opacity: 0 }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+              className="flex h-screen w-screen flex-shrink-0 snap-center snap-always"
             >
               <div className="flex w-full flex-col justify-between p-8 md:w-1/2 md:p-16 lg:p-24">
                 <div>
@@ -583,7 +585,7 @@ function ProjectsSection() {
           ))}
         </div>
       </div>
-    </section>
+    </div>
   )
 }
 

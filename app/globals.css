@@ -87,6 +87,11 @@
     @apply bg-background text-foreground;
   }
 
+  /* Adding smooth scroll for entire page */
+  html {
+    scroll-behavior: smooth;
+  }
+
   /* Neo-Brutalism typography - bold and clear */
   h1,
   h2,
@@ -111,16 +116,21 @@
   }
 }
 
-/* Removed html { scroll-behavior: smooth; } as it is moved into .scrollbar-hide */
-
 /* Added scrollbar hiding utilities for horizontal scroll section */
 .scrollbar-hide {
   -ms-overflow-style: none;
   scrollbar-width: none;
-  /* Enhanced smooth scrolling behavior */
+  /* Enhanced smooth scrolling with will-change for better performance */
   scroll-behavior: smooth;
+  will-change: scroll-position;
 }
 
 .scrollbar-hide::-webkit-scrollbar {
   display: none;
+}
+
+/* Added GPU acceleration for smoother animations */
+.snap-x {
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
 }
