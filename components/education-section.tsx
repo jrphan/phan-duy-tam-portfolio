@@ -11,6 +11,8 @@ export function EducationSection() {
   return (
     <section
       ref={ref}
+      id="education"
+      aria-labelledby="education-heading"
       className="relative bg-secondary px-6 py-24 md:px-12 lg:px-24"
     >
       <div className="mx-auto max-w-7xl">
@@ -20,7 +22,10 @@ export function EducationSection() {
           transition={{ duration: 0.4 }}
         >
           <div className="mb-16 inline-block border-4 border-black bg-yellow-500 p-4 brutalist-shadow-lg">
-            <h2 className="text-4xl font-black uppercase tracking-tighter md:text-5xl">
+            <h2
+              id="education-heading"
+              className="text-4xl font-black uppercase tracking-tighter md:text-5xl"
+            >
               Education
             </h2>
           </div>

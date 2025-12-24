@@ -5,7 +5,11 @@ import { Mail, Github, Linkedin } from "lucide-react";
 
 export function ContactSection() {
   return (
-    <section id="contact" className="relative px-6 py-24 md:px-12 lg:px-24">
+    <section
+      id="contact"
+      aria-labelledby="contact-heading"
+      className="relative px-6 py-24 md:px-12 lg:px-24"
+    >
       <div className="mx-auto max-w-5xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -15,7 +19,10 @@ export function ContactSection() {
           className="text-center"
         >
           <div className="mb-12 inline-block border-4 border-black bg-accent p-4 brutalist-shadow-lg">
-            <h2 className="text-4xl font-black uppercase tracking-tighter md:text-5xl">
+            <h2
+              id="contact-heading"
+              className="text-4xl font-black uppercase tracking-tighter md:text-5xl"
+            >
               Let&apos;s Connect
             </h2>
           </div>

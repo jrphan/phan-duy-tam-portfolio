@@ -35,6 +35,8 @@ export function SkillsSection() {
   return (
     <section
       ref={ref}
+      id="skills"
+      aria-labelledby="skills-heading"
       className="relative bg-secondary px-6 py-24 md:px-12 lg:px-24"
     >
       <div className="mx-auto max-w-7xl">
@@ -44,7 +46,10 @@ export function SkillsSection() {
           transition={{ duration: 0.4 }}
         >
           <div className="mb-16 inline-block border-4 border-black bg-accent p-4 brutalist-shadow-lg">
-            <h2 className="text-4xl font-black uppercase tracking-tighter md:text-5xl">
+            <h2
+              id="skills-heading"
+              className="text-4xl font-black uppercase tracking-tighter md:text-5xl"
+            >
               Technical Skills
             </h2>
           </div>

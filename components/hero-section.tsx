@@ -5,7 +5,11 @@ import { Mail, MapPin, Phone, ArrowRight, Code2 } from "lucide-react";
 
 export function HeroSection() {
   return (
-    <section className="relative min-h-screen w-full px-6 py-24 md:px-12 lg:px-24 flex">
+    <section
+      id="hero"
+      aria-labelledby="hero-heading"
+      className="relative flex min-h-screen w-full px-6 py-24 md:px-12 lg:px-24"
+    >
       <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-2">
         {/* Left Content */}
         <motion.div
@@ -16,7 +20,10 @@ export function HeroSection() {
         >
           <div className="space-y-4">
             <div className="inline-block border-4 border-black bg-yellow-500 p-4 brutalist-shadow-lg">
-              <h1 className="text-4xl font-black uppercase tracking-tighter md:text-5xl lg:text-6xl">
+              <h1
+                id="hero-heading"
+                className="text-4xl font-black uppercase tracking-tighter md:text-5xl lg:text-6xl"
+              >
                 PHAN DUY TAM
               </h1>
             </div>
