@@ -142,4 +142,3 @@ export function ExperienceSection() {
     </section>
   );
 }
-
