@@ -122,7 +122,7 @@ export function HeroSection() {
                     <div className="text-xs font-bold uppercase">Years Exp</div>
                   </div>
                   <div className="border-3 border-black bg-white p-4 text-center brutalist-shadow-sm">
-                    <div className="text-3xl font-black">20+</div>
+                    <div className="text-3xl font-black">6+</div>
                     <div className="text-xs font-bold uppercase">Projects</div>
                   </div>
                   <div className="border-3 border-black bg-yellow-500 p-4 text-center brutalist-shadow-sm">

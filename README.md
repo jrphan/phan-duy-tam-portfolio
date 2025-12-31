@@ -1,30 +1,17 @@
 # Portfolio website with Next.js
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
-
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/phanduytam0306ltp-5623s-projects/v0-portfolio-website-with-next-js)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/r6B1FnMhYMr)
-
 ## Overview
 
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
+This is a personal portfolio website built with Next.js and deployed on Vercel.
 
 ## Deployment
 
 Your project is live at:
 
-**[https://vercel.com/phanduytam0306ltp-5623s-projects/v0-portfolio-website-with-next-js](https://vercel.com/phanduytam0306ltp-5623s-projects/v0-portfolio-website-with-next-js)**
-
-## Build your app
-
-Continue building your app on:
-
-**[https://v0.app/chat/r6B1FnMhYMr](https://v0.app/chat/r6B1FnMhYMr)**
+**https://vercel.com/**
 
 ## How It Works
 
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+1. Edit the source code in this repository.
+2. Commit and push your changes.
+3. Vercel (or your chosen platform) deploys the latest version from this repository.
