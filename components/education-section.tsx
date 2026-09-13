@@ -41,7 +41,7 @@ export function EducationSection() {
               <div className="mt-2 flex flex-wrap gap-2 text-sm font-bold">
                 <span>Ho Chi Minh City</span>
                 <span>•</span>
-                <span>2019 – 2023</span>
+                <span>GPA: 7.48</span>
               </div>
             </div>
           </div>

@@ -9,26 +9,41 @@ export function SkillsSection() {
   const isInView = useInView(ref, { once: true, amount: 0.3 });
 
   const skills = {
-    "Languages & Core": ["TypeScript", "JavaScript", "HTML5", "CSS3"],
-    Frameworks: ["React.js", "Next.js", "App Router", "Server Components"],
-    "State Management": [
+    "Languages & Core": [
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "HTML5 / CSS3",
+      "DOM Manipulation",
+    ],
+    "Frameworks & Web": [
+      "React.js",
+      "Next.js (App Router)",
+      "Server Components",
+      "SSR / ISR",
+    ],
+    "State & Data Layer": [
       "Redux Toolkit",
       "TanStack Query",
-      "Context API",
-      "Zustand",
+      "GraphQL",
+      "Zustand / Context API",
     ],
-    Architecture: ["Monorepo", "Turborepo", "Vite", "Docker"],
+    "Architecture & Tools": [
+      "Monorepo (Turborepo)",
+      "Vite",
+      "Docker",
+      "WebSockets / REST",
+    ],
     "UI Engineering": [
       "Tailwind CSS",
       "Shadcn/ui",
       "Ant Design",
       "Styled-Components",
     ],
-    Performance: [
+    "Performance & Quality": [
       "Core Web Vitals",
-      "Lazy Loading",
       "Code Splitting",
-      "Image Optimization",
+      "Lazy Loading",
+      "Jest / ESLint",
     ],
   };
 

@@ -10,57 +10,68 @@ export function ExperienceSection() {
 
   const experiences = [
     {
-      role: "Software Engineer",
-      company: "Base Business Solutions",
-      location: "Ho Chi Minh City",
-      period: "Jun 2023 – Present",
+      role: "Frontend Engineer / Core Contributor",
+      company: "MoAdata Vietnam",
+      location: "Ho Chi Minh City, Vietnam",
+      period: "Feb 2026 – Aug 2026",
       color: "bg-accent",
       projects: [
         {
-          title: "Enterprise CRM Platform (uCRM)",
+          title: "MOAlifeplus Admin & GPGA Mall Storefront",
           highlights: [
-            "Architected migration to Monorepo (Turborepo)",
-            "Developed JSON-driven Dynamic Form Engine",
-            "Optimized data fetching with caching strategies",
-          ],
-        },
-        {
-          title: "Eximbank Portal",
-          highlights: [
-            "Delivered banking portal using Next.js App Router with SSR",
-            "Ensured SEO optimization and instant load times",
-          ],
-        },
-        {
-          title: "Vietinbank Portal",
-          highlights: [
-            "Built customer-facing portal for news & tickets",
-            "Optimized ticket lookup for secure retrieval",
+            "Spearheaded frontend architecture for an international Korean E-commerce ecosystem, delivering both the customer-facing Storefront (GPGA Mall) and comprehensive Admin/Backoffice (MOAlifeplus).",
+            "Re-engineered and fully customized the Saleor Admin dashboard using React.js and TypeScript, streamlining order fulfillment, merchant settlement, and back-office management.",
+            "Architected a high-converting, mobile-first Storefront leveraging Next.js (App Router, SSR/ISR), drastically improving page load times and achieving top Core Web Vitals.",
+            "Integrated payment gateways and automated back-office workflows, ensuring high data consistency, error resilience, and smooth merchant operations.",
           ],
         },
       ],
     },
     {
-      role: "Software Engineer",
-      company: "Hailinh.com.vn",
+      role: "Software Engineer (Key Contributor)",
+      company: "Base Business Solutions",
+      location: "Ho Chi Minh City, Vietnam",
+      period: "Jun 2023 – Feb 2026",
+      color: "bg-white",
+      projects: [
+        {
+          title: "Enterprise CRM Platform (uCRM) - V3 Legacy & V4 Migration",
+          highlights: [
+            "Architected and spearheaded migration to modern Monorepo (Turborepo), centralizing shared UI libraries to eliminate code duplication across modules.",
+            "Developed JSON-driven Dynamic Form Engine, empowering enterprise clients to configure custom fields and runtime validation logic (50% faster feature delivery).",
+            "Refactored legacy CRM data-fetching layer with structured caching strategies, eliminating redundant API calls and reducing peak traffic backend load.",
+          ],
+        },
+        {
+          title: "Eximbank Portal (dvkh.eximbank.com.vn) & Vietinbank Portal (contact.vietinbank.vn)",
+          highlights: [
+            "Delivered high-security banking portal using Next.js (App Router, SSR) ensuring instant initial load and optimal SEO performance.",
+            "Developed customer-facing support ticket tracking and feedback submission systems with robust data security.",
+          ],
+        },
+      ],
+    },
+    {
+      role: "Software Engineer (Contract)",
+      company: "Hailinh.com.vn (Construction E-commerce)",
       location: "Remote",
       period: "Jun 2025 – Sep 2025",
       color: "bg-white",
       highlights: [
-        "Built e-commerce platform handling 10,000+ SKUs",
-        "Architected MongoDB + Prisma ORM with sub-second query",
-        "Leveraged Next.js ISR for zero downtime",
+        "End-to-End Product Ownership: Designed, built, and deployed an e-commerce platform managing 10,000+ SKUs.",
+        "Achieved verified 94+ Google PageSpeed Insights score (94 Perf, 97 A11y, 100 Best Practices, 100 SEO, 0.6s LCP) via next-gen WebP formats, dynamic imports, and Next.js ISR.",
+        "Architected scalable MongoDB schemas via Prisma ORM, enabling fast faceted filtering with sub-second response times.",
       ],
     },
     {
       role: "Frontend Developer",
       company: "TGL Solutions",
-      location: "Ho Chi Minh City",
+      location: "Ho Chi Minh City, Vietnam",
       period: "Feb 2022 – May 2023",
       color: "bg-white",
       highlights: [
-        "Developed Employee Management System with React & GraphQL",
-        "Built Livestreaming Module with low-latency video",
+        "Developed an Employee Management System using React.js and GraphQL, integrating WebSockets for real-time calculation and alert systems.",
+        "Built an interactive livestreaming interface with third-party streaming integration, supporting low-latency playback and live chat.",
       ],
     },
   ];
